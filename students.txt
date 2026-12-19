@@ -1,0 +1,7 @@
+avishi,26ucc117,49.0
+python -u "c:\Users\123av\OneDrive\Desktop\student management\project.py",python -u "c:\Users\123av\OneDrive\Desktop\student management\project.py",49.0
+5,5,5.0
+a,a,2.0
+python -u "c:\Users\123av\OneDrive\Desktop\student management\project.py",26ucc117,49.0
+avihsi,2,2.0
+avishi,33,45.0
